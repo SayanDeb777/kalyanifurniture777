@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Kalyani Furnitures – Strong & Durable Metal Furniture in Baguiati, Kolkata. Shop metal beds, steel almirahs, study tables, chairs and racks at affordable prices. Call 9051031702.">
+<meta name="keywords" content="metal furniture Kolkata, steel almirah Baguiati, metal bed Kolkata, furniture shop near me, Kalyani Furnitures, affordable furniture Kolkata">
+<title>Kalyani Furnitures – Strong & Durable Metal Furniture, Kolkata</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blue: #1a4fa0;
+    --blue-dark: #0f2f6a;
+    --blue-light: #2563c4;
+    --blue-pale: #e8f0fd;
+    --black: #0d0d0d;
+    --gray-dark: #222;
+    --gray: #555;
+    --gray-light: #f4f6fa;
+    --white: #ffffff;
+    --accent: #f0a500;
+    --radius: 10px;
+    --shadow: 0 4px 24px rgba(26,79,160,0.10);
+    --shadow-hover: 0 8px 36px rgba(26,79,160,0.18);
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Barlow', sans-serif; color: var(--black); background: var(--white); overflow-x: hidden; }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(255,255,255,0.97); backdrop-filter: blur(10px);
+    border-bottom: 1.5px solid #e2e8f5;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 5%; height: 64px;
+  }
+  .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .nav-logo-icon {
+    width: 38px; height: 38px; background: var(--blue); border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .nav-logo-icon svg { width: 22px; height: 22px; fill: white; }
+  .nav-brand { font-family: 'Barlow Condensed', sans-serif; font-size: 20px; font-weight: 800; color: var(--blue-dark); letter-spacing: 0.3px; line-height: 1.1; }
+  .nav-brand span { display: block; font-size: 10px; font-weight: 500; color: var(--gray); letter-spacing: 1px; text-transform: uppercase; font-family: 'Barlow', sans-serif; }
+  .nav-links { display: flex; gap: 28px; list-style: none; }
+  .nav-links a { text-decoration: none; color: var(--gray-dark); font-size: 14px; font-weight: 500; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--blue); }
+  .nav-cta { background: var(--blue); color: white; padding: 9px 20px; border-radius: 6px; font-size: 14px; font-weight: 600; text-decoration: none; transition: background 0.2s; white-space: nowrap; }
+  .nav-cta:hover { background: var(--blue-dark); }
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+  .hamburger span { display: block; width: 24px; height: 2px; background: var(--blue-dark); border-radius: 2px; transition: all 0.3s; }
+  .mobile-menu { display: none; position: fixed; top: 64px; left: 0; right: 0; background: white; z-index: 99; padding: 20px 5%; border-bottom: 1px solid #e2e8f5; flex-direction: column; gap: 16px; }
+  .mobile-menu a { text-decoration: none; color: var(--gray-dark); font-size: 16px; font-weight: 500; padding: 8px 0; border-bottom: 1px solid #f0f0f0; }
+  .mobile-menu.open { display: flex; }
+
+  /* ── HERO ── */
+  .hero {
+    margin-top: 64px;
+    background: linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 60%, #2a6dd9 100%);
+    position: relative; overflow: hidden;
+    padding: 80px 5% 0;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: end; min-height: 580px;
+  }
+  .hero::before {
+    content: ''; position: absolute; inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+  .hero-content { position: relative; z-index: 1; padding-bottom: 80px; }
+  .hero-badge {
+    display: inline-block; background: rgba(255,255,255,0.15); color: white;
+    font-size: 12px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase;
+    padding: 6px 16px; border-radius: 100px; margin-bottom: 24px;
+    border: 1px solid rgba(255,255,255,0.25);
+  }
+  .hero h1 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(38px, 5vw, 60px); font-weight: 800; color: white; line-height: 1.05;
+    margin-bottom: 20px; letter-spacing: -0.5px;
+  }
+  .hero h1 span { color: var(--accent); }
+  .hero-sub { font-size: 17px; color: rgba(255,255,255,0.85); margin-bottom: 12px; font-weight: 500; }
+  .hero-tags { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 36px; }
+  .hero-tag { background: rgba(255,255,255,0.12); color: white; padding: 5px 14px; border-radius: 100px; font-size: 13px; font-weight: 500; border: 1px solid rgba(255,255,255,0.2); }
+  .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn-primary { background: white; color: var(--blue-dark); padding: 14px 28px; border-radius: 8px; font-size: 15px; font-weight: 700; text-decoration: none; transition: all 0.2s; display: inline-flex; align-items: center; gap: 8px; }
+  .btn-primary:hover { background: var(--accent); color: white; transform: translateY(-2px); }
+  .btn-outline { background: transparent; color: white; padding: 14px 28px; border-radius: 8px; font-size: 15px; font-weight: 600; text-decoration: none; border: 2px solid rgba(255,255,255,0.5); transition: all 0.2s; display: inline-flex; align-items: center; gap: 8px; }
+  .btn-outline:hover { background: rgba(255,255,255,0.1); border-color: white; transform: translateY(-2px); }
+  .hero-image-col { position: relative; z-index: 1; align-self: end; }
+  .hero-img-box {
+    width: 100%; aspect-ratio: 4/3; border-radius: 16px 16px 0 0; overflow: hidden;
+    background: linear-gradient(180deg, #1e3a6e 0%, #162d57 100%);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .hero-img-box img { width: 100%; height: 100%; object-fit: cover; opacity: 0.95; }
+  .hero-stats {
+    position: absolute; bottom: 24px; left: 24px;
+    display: flex; gap: 12px; flex-wrap: wrap;
+  }
+  .stat-pill {
+    background: rgba(255,255,255,0.95); border-radius: 8px; padding: 10px 16px;
+    display: flex; align-items: center; gap: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+  }
+  .stat-pill strong { font-size: 18px; color: var(--blue-dark); font-weight: 800; font-family: 'Barlow Condensed', sans-serif; }
+  .stat-pill span { font-size: 12px; color: var(--gray); font-weight: 500; line-height: 1.2; }
+
+  /* ── TRUST BAR ── */
+  .trust-bar { background: var(--gray-light); border-bottom: 1px solid #e2e8f5; padding: 18px 5%; }
+  .trust-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+  .trust-item { display: flex; align-items: center; gap: 10px; }
+  .trust-icon { width: 36px; height: 36px; background: var(--blue-pale); border-radius: 8px; display: flex; align-items: center; justify-content: center; }
+  .trust-icon svg { width: 18px; height: 18px; fill: var(--blue); }
+  .trust-item p { font-size: 13px; color: var(--gray); line-height: 1.3; }
+  .trust-item p strong { display: block; color: var(--gray-dark); font-size: 14px; font-weight: 600; }
+  .trust-divider { width: 1px; height: 36px; background: #dde4f0; }
+
+  /* ── SECTIONS ── */
+  section { padding: 80px 5%; }
+  .container { max-width: 1100px; margin: 0 auto; }
+  .section-tag { font-size: 12px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--blue); margin-bottom: 10px; }
+  .section-title { font-family: 'Barlow Condensed', sans-serif; font-size: clamp(30px, 4vw, 44px); font-weight: 800; color: var(--gray-dark); line-height: 1.1; margin-bottom: 14px; }
+  .section-sub { font-size: 16px; color: var(--gray); max-width: 560px; line-height: 1.7; }
+  .section-header { margin-bottom: 50px; }
+  .section-header.center { text-align: center; }
+  .section-header.center .section-sub { margin: 0 auto; }
+
+  /* ── ABOUT ── */
+  .about { background: white; }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+  .about-img { position: relative; }
+  .about-img-main { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 14px; }
+  .about-badge-box {
+    position: absolute; bottom: -20px; right: -20px;
+    background: var(--blue-dark); color: white; border-radius: 12px;
+    padding: 18px 22px; text-align: center; box-shadow: 0 8px 32px rgba(15,47,106,0.35);
+  }
+  .about-badge-box strong { font-family: 'Barlow Condensed', sans-serif; font-size: 40px; font-weight: 800; display: block; line-height: 1; }
+  .about-badge-box span { font-size: 12px; font-weight: 500; opacity: 0.8; }
+  .about-text p { font-size: 16px; color: var(--gray); line-height: 1.8; margin-bottom: 20px; }
+  .about-highlights { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 28px; }
+  .highlight-card { background: var(--gray-light); border-radius: var(--radius); padding: 16px; border-left: 3px solid var(--blue); }
+  .highlight-card strong { display: block; font-size: 15px; color: var(--gray-dark); font-weight: 700; margin-bottom: 4px; }
+  .highlight-card span { font-size: 13px; color: var(--gray); }
+
+  /* ── PRODUCTS ── */
+  .products { background: var(--gray-light); }
+  .products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+  .product-card {
+    background: white; border-radius: 14px; overflow: hidden;
+    box-shadow: var(--shadow); transition: all 0.3s; border: 1px solid #eaf0fb;
+  }
+  .product-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-hover); }
+  .product-img { width: 100%; aspect-ratio: 4/3; object-fit: cover; background: #e8edf5; }
+  .product-body { padding: 20px; }
+  .product-tag { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--blue); margin-bottom: 8px; }
+  .product-body h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 700; color: var(--gray-dark); margin-bottom: 8px; }
+  .product-body p { font-size: 14px; color: var(--gray); line-height: 1.6; margin-bottom: 16px; }
+  .product-link { font-size: 14px; font-weight: 600; color: var(--blue); text-decoration: none; display: inline-flex; align-items: center; gap: 5px; transition: gap 0.2s; }
+  .product-link:hover { gap: 10px; }
+  .product-link svg { width: 14px; height: 14px; fill: var(--blue); }
+
+  /* ── WHY CHOOSE US ── */
+  .why { background: var(--blue-dark); }
+  .why .section-title { color: white; }
+  .why .section-tag { color: var(--accent); }
+  .why .section-sub { color: rgba(255,255,255,0.7); }
+  .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  .why-card { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); border-radius: 14px; padding: 28px; transition: all 0.3s; }
+  .why-card:hover { background: rgba(255,255,255,0.12); transform: translateY(-4px); }
+  .why-icon { width: 48px; height: 48px; background: rgba(255,255,255,0.1); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 18px; }
+  .why-icon svg { width: 24px; height: 24px; fill: var(--accent); }
+  .why-card h3 { font-size: 17px; font-weight: 700; color: white; margin-bottom: 8px; }
+  .why-card p { font-size: 14px; color: rgba(255,255,255,0.65); line-height: 1.7; }
+
+  /* ── FEATURED ── */
+  .featured { background: white; }
+  .featured-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .featured-main { grid-row: span 2; position: relative; border-radius: 16px; overflow: hidden; }
+  .featured-main img { width: 100%; height: 100%; object-fit: cover; min-height: 380px; }
+  .featured-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(10,25,60,0.85) 0%, transparent 55%);
+    display: flex; flex-direction: column; justify-content: flex-end; padding: 28px;
+  }
+  .featured-overlay .badge { background: var(--accent); color: #2d1a00; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 4px 12px; border-radius: 100px; width: fit-content; margin-bottom: 12px; }
+  .featured-overlay h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 800; color: white; margin-bottom: 8px; }
+  .featured-overlay p { font-size: 14px; color: rgba(255,255,255,0.75); line-height: 1.5; }
+  .featured-small { border-radius: 14px; overflow: hidden; position: relative; }
+  .featured-small img { width: 100%; height: 180px; object-fit: cover; }
+  .featured-small-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(10,25,60,0.8) 0%, transparent 50%);
+    display: flex; flex-direction: column; justify-content: flex-end; padding: 18px;
+  }
+  .featured-small-overlay span { font-size: 10px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent); margin-bottom: 4px; }
+  .featured-small-overlay h4 { font-family: 'Barlow Condensed', sans-serif; font-size: 20px; font-weight: 800; color: white; }
+
+  /* ── CONTACT ── */
+  .contact { background: var(--gray-light); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+  .contact-info { display: flex; flex-direction: column; gap: 24px; }
+  .contact-card { background: white; border-radius: 14px; padding: 24px; border: 1px solid #e2e8f5; box-shadow: var(--shadow); }
+  .contact-card h3 { font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--blue); margin-bottom: 16px; }
+  .contact-row { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+  .contact-row:last-child { margin-bottom: 0; }
+  .contact-ic { width: 40px; height: 40px; background: var(--blue-pale); border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .contact-ic svg { width: 18px; height: 18px; fill: var(--blue); }
+  .contact-row a { font-size: 16px; font-weight: 600; color: var(--blue-dark); text-decoration: none; display: block; }
+  .contact-row a:hover { color: var(--blue); }
+  .contact-row p { font-size: 14px; color: var(--gray); line-height: 1.5; }
+  .hours-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .hours-item { background: var(--gray-light); border-radius: 8px; padding: 12px 14px; }
+  .hours-item span { font-size: 12px; color: var(--gray); font-weight: 500; display: block; margin-bottom: 3px; }
+  .hours-item strong { font-size: 15px; color: var(--gray-dark); font-weight: 700; }
+  .hours-open { background: #e8f9ee; }
+  .hours-open strong { color: #176534; }
+  .map-box { border-radius: 14px; overflow: hidden; box-shadow: var(--shadow); border: 1px solid #e2e8f5; }
+  .map-box iframe { display: block; width: 100%; height: 100%; min-height: 420px; border: none; }
+  .wa-btn { display: flex; align-items: center; gap: 12px; background: #25d366; color: white; border-radius: 10px; padding: 16px 22px; text-decoration: none; font-size: 16px; font-weight: 700; transition: all 0.2s; margin-top: 4px; }
+  .wa-btn:hover { background: #1da851; transform: translateY(-2px); }
+  .wa-btn svg { width: 24px; height: 24px; fill: white; flex-shrink: 0; }
+
+  /* ── FOOTER ── */
+  footer { background: var(--black); color: white; padding: 50px 5% 28px; }
+  .footer-top { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
+  .footer-brand { font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 800; color: white; margin-bottom: 12px; }
+  .footer-brand span { color: var(--accent); }
+  .footer-desc { font-size: 14px; color: rgba(255,255,255,0.55); line-height: 1.7; margin-bottom: 20px; }
+  .footer-col h4 { font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,255,255,0.45); margin-bottom: 16px; }
+  .footer-col a { display: block; font-size: 14px; color: rgba(255,255,255,0.7); text-decoration: none; margin-bottom: 10px; transition: color 0.2s; }
+  .footer-col a:hover { color: white; }
+  .footer-col p { font-size: 14px; color: rgba(255,255,255,0.6); line-height: 1.7; margin-bottom: 10px; }
+  .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 22px; display: flex; align-items: center; justify-content: space-between; flex-wrap: gap; gap: 10px; }
+  .footer-bottom p { font-size: 13px; color: rgba(255,255,255,0.4); }
+
+  /* ── FLOATING WA ── */
+  .wa-float { position: fixed; bottom: 28px; right: 28px; z-index: 99; width: 58px; height: 58px; background: #25d366; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 24px rgba(37,211,102,0.45); text-decoration: none; transition: all 0.25s; }
+  .wa-float:hover { transform: scale(1.1); background: #1da851; }
+  .wa-float svg { width: 28px; height: 28px; fill: white; }
+  .wa-float-pulse { position: absolute; inset: -4px; border-radius: 50%; border: 2px solid rgba(37,211,102,0.5); animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0;transform:scale(1.25)} }
+
+  /* ── ANIMATIONS ── */
+  .fade-up { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .fade-up.visible { opacity: 1; transform: translateY(0); }
+  .fade-up-d1 { transition-delay: 0.1s; }
+  .fade-up-d2 { transition-delay: 0.2s; }
+  .fade-up-d3 { transition-delay: 0.3s; }
+  .fade-up-d4 { transition-delay: 0.4s; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .hero { grid-template-columns: 1fr; padding-bottom: 40px; }
+    .hero-image-col { display: none; }
+    .about-grid { grid-template-columns: 1fr; }
+    .about-img { margin-bottom: 40px; }
+    .about-badge-box { bottom: 10px; right: 10px; }
+    .featured-grid { grid-template-columns: 1fr; }
+    .featured-main { grid-row: span 1; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .footer-top { grid-template-columns: 1fr 1fr; }
+    .nav-links, .nav-cta { display: none; }
+    .hamburger { display: flex; }
+  }
+  @media (max-width: 600px) {
+    section { padding: 60px 4%; }
+    .hero { padding: 50px 4% 40px; }
+    .footer-top { grid-template-columns: 1fr; }
+    .about-highlights { grid-template-columns: 1fr; }
+    .hours-grid { grid-template-columns: 1fr; }
+    .trust-divider { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-icon">
+      <svg viewBox="0 0 24 24"><path d="M4 5h16v2H4zm0 4h16v2H4zm0 4h10v2H4zm0 4h16v2H4z"/></svg>
+    </div>
+    <div class="nav-brand">Kalyani Furnitures<span>Metal Furniture, Kolkata</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#featured">Featured</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="tel:9051031702" class="nav-cta">📞 Call Now</a>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about">About</a>
+  <a href="#products">Products</a>
+  <a href="#why">Why Choose Us</a>
+  <a href="#featured">Featured</a>
+  <a href="#contact">Contact</a>
+  <a href="tel:9051031702" style="color:var(--blue);font-weight:700;">📞 Call: 9051031702</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-badge">🏠 Kolkata's Trusted Metal Furniture Shop</div>
+    <h1>Strong &amp; <span>Durable</span> Metal Furniture for Your Home</h1>
+    <p class="hero-sub">Built to last. Priced for everyone.</p>
+    <div class="hero-tags">
+      <span class="hero-tag">✔ Affordable</span>
+      <span class="hero-tag">✔ Long-Lasting</span>
+      <span class="hero-tag">✔ Stylish</span>
+    </div>
+    <div class="hero-btns">
+      <a href="tel:9051031702" class="btn-primary">
+        <svg viewBox="0 0 24 24" style="width:18px;height:18px;fill:currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+        Call Now
+      </a>
+      <a href="#products" class="btn-outline">
+        <svg viewBox="0 0 24 24" style="width:18px;height:18px;fill:currentColor"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"/></svg>
+        View Products
+      </a>
+    </div>
+  </div>
+  <div class="hero-image-col">
+    <div class="hero-img-box">
+      <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=700&q=80" alt="Metal furniture showroom" onerror="this.style.display='none'">
+    </div>
+    <div class="hero-stats">
+      <div class="stat-pill">
+        <strong>10+</strong>
+        <span>Years of<br>Experience</span>
+      </div>
+      <div class="stat-pill">
+        <strong>1000+</strong>
+        <span>Happy<br>Customers</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-inner">
+    <div class="trust-item">
+      <div class="trust-icon"><svg viewBox="0 0 24 24"><path d="M12 1l3.09 6.26L22 8.27l-5 4.87 1.18 6.88L12 16.77l-6.18 3.25L7 13.14 2 8.27l6.91-1.01L12 1z"/></svg></div>
+      <p><strong>Premium Quality</strong>High-grade steel construction</p>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <div class="trust-icon"><svg viewBox="0 0 24 24"><path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 .69-.49 1.79-2.7 1.79-2.06 0-2.87-.92-2.98-2.1h-2.2c.12 2.19 1.76 3.42 3.68 3.83V21h3v-2.15c1.95-.37 3.5-1.5 3.5-3.55 0-2.84-2.43-3.81-4.7-4.4z"/></svg></div>
+      <p><strong>Affordable Pricing</strong>Best value in Kolkata</p>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <div class="trust-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg></div>
+      <p><strong>Customization Available</strong>Made to your requirements</p>
+    </div>
+    <div class="trust-divider"></div>
+    <div class="trust-item">
+      <div class="trust-icon"><svg viewBox="0 0 24 24"><path d="M12 2L4.5 20.29l.71.71L12 18l6.79 3 .71-.71L12 2z"/></svg></div>
+      <p><strong>Local Trusted Shop</strong>Baguiati, Kolkata since years</p>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img fade-up">
+        <img class="about-img-main" src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=80" alt="Kalyani Furnitures showroom" onerror="this.style.background:'#e8edf5'">
+        <div class="about-badge-box">
+          <strong>10+</strong>
+          <span>Years of Trust</span>
+        </div>
+      </div>
+      <div class="about-text fade-up fade-up-d1">
+        <p class="section-tag">About Us</p>
+        <h2 class="section-title">Your Trusted Local<br>Furniture Partner</h2>
+        <p>Kalyani Furnitures is a leading metal furniture shop in Baguiati, Kolkata — serving families and businesses with strong, reliable, and affordable steel furniture for over a decade.</p>
+        <p>We specialise in high-quality metal beds, steel almirahs, study tables, chairs, and storage racks. Every piece we sell is built to last, combining solid craftsmanship with elegant design that fits perfectly in any home.</p>
+        <div class="about-highlights">
+          <div class="highlight-card">
+            <strong>Local Shop, Real Quality</strong>
+            <span>Visit us at Hatiara Gote, Baguiati</span>
+          </div>
+          <div class="highlight-card">
+            <strong>Customisation Available</strong>
+            <span>Tell us your need, we'll build it</span>
+          </div>
+          <div class="highlight-card">
+            <strong>Affordable for All</strong>
+            <span>Honest pricing, no hidden charges</span>
+          </div>
+          <div class="highlight-card">
+            <strong>After-Sales Support</strong>
+            <span>We stand behind every product we sell</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+  <div class="container">
+    <div class="section-header center fade-up">
+      <p class="section-tag">Our Products</p>
+      <h2 class="section-title">Metal Furniture for Every Need</h2>
+      <p class="section-sub">Explore our wide range of strong, durable, and stylish metal furniture — crafted to last a lifetime.</p>
+    </div>
+    <div class="products-grid">
+      <div class="product-card fade-up fade-up-d1">
+        <img class="product-img" src="https://images.unsplash.com/photo-1540518614846-7eded433c457?w=500&q=80" alt="Metal Beds">
+        <div class="product-body">
+          <p class="product-tag">Bedroom</p>
+          <h3>Metal Beds</h3>
+          <p>Sturdy steel-frame beds available in single, double, and queen sizes. Rust-resistant finish for long-lasting use.</p>
+          <a href="tel:9051031702" class="product-link">Enquire Now <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></a>
+        </div>
+      </div>
+      <div class="product-card fade-up fade-up-d2">
+        <img class="product-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" alt="Steel Almirah">
+        <div class="product-body">
+          <p class="product-tag">Storage</p>
+          <h3>Steel Almirah</h3>
+          <p>Heavy-duty steel almirahs with secure locking systems. Ideal for clothes, documents, and valuables. Multiple sizes available.</p>
+          <a href="tel:9051031702" class="product-link">Enquire Now <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></a>
+        </div>
+      </div>
+      <div class="product-card fade-up fade-up-d3">
+        <img class="product-img" src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=500&q=80" alt="Study Tables">
+        <div class="product-body">
+          <p class="product-tag">Study & Work</p>
+          <h3>Study Tables</h3>
+          <p>Strong metal-frame study tables with spacious tops and drawer storage. Perfect for students and home offices.</p>
+          <a href="tel:9051031702" class="product-link">Enquire Now <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></a>
+        </div>
+      </div>
+      <div class="product-card fade-up fade-up-d4">
+        <img class="product-img" src="https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?w=500&q=80" alt="Chairs and Racks">
+        <div class="product-body">
+          <p class="product-tag">Seating & Storage</p>
+          <h3>Chairs &amp; Racks</h3>
+          <p>Metal folding chairs, visitor chairs, and industrial-grade storage racks. Built for strength and everyday use.</p>
+          <a href="tel:9051031702" class="product-link">Enquire Now <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why" id="why">
+  <div class="container">
+    <div class="section-header fade-up">
+      <p class="section-tag">Why Choose Us</p>
+      <h2 class="section-title">Why Families Trust<br>Kalyani Furnitures</h2>
+      <p class="section-sub" style="color:rgba(255,255,255,0.65)">We don't just sell furniture — we deliver quality, trust, and value that lasts for years.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card fade-up fade-up-d1">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M12 1l3.09 6.26L22 8.27l-5 4.87 1.18 6.88L12 16.77l-6.18 3.25L7 13.14 2 8.27l6.91-1.01L12 1z"/></svg></div>
+        <h3>High-Quality Steel Furniture</h3>
+        <p>We use only premium grade steel for all our products — ensuring strength, durability, and a clean, long-lasting finish.</p>
+      </div>
+      <div class="why-card fade-up fade-up-d2">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 .69-.49 1.79-2.7 1.79-2.06 0-2.87-.92-2.98-2.1h-2.2c.12 2.19 1.76 3.42 3.68 3.83V21h3v-2.15c1.95-.37 3.5-1.5 3.5-3.55 0-2.84-2.43-3.81-4.7-4.4z"/></svg></div>
+        <h3>Affordable Pricing</h3>
+        <p>Quality furniture doesn't have to be expensive. We offer the most competitive prices in Kolkata — no hidden charges, ever.</p>
+      </div>
+      <div class="why-card fade-up fade-up-d3">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M17 8C8 10 5.9 16.17 3.82 19.92L5.71 21l1-2.3A4.49 4.49 0 0 0 8 19c8 0 10-8 10-8s-3 1-5 0c0 0 3-1 4-5 0 0-5 2-7 7-1-2 0-5 2-7z"/></svg></div>
+        <h3>Long-Lasting Durability</h3>
+        <p>Our furniture is engineered to withstand years of daily use. Rust-proof coatings and solid welding make it truly built to last.</p>
+      </div>
+      <div class="why-card fade-up fade-up-d1">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></div>
+        <h3>Local Trusted Shop</h3>
+        <p>Based in Baguiati, Kolkata, we are a well-known and trusted name in the community. Visit our showroom and see for yourself.</p>
+      </div>
+      <div class="why-card fade-up fade-up-d2">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg></div>
+        <h3>Customisation Available</h3>
+        <p>Need a specific size, colour, or design? We offer custom metal furniture tailored to your exact requirements and space.</p>
+      </div>
+      <div class="why-card fade-up fade-up-d3">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg></div>
+        <h3>Friendly Customer Service</h3>
+        <p>Our team is here to help you find the right furniture. We listen, advise, and ensure you leave happy with your purchase.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED -->
+<section class="featured" id="featured">
+  <div class="container">
+    <div class="section-header fade-up">
+      <p class="section-tag">Featured & New Arrivals</p>
+      <h2 class="section-title">Our Best-Selling Pieces</h2>
+      <p class="section-sub">Handpicked favourites loved by customers across Kolkata. Visit our showroom to see the full collection.</p>
+    </div>
+    <div class="featured-grid fade-up">
+      <div class="featured-main">
+        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=700&q=80" alt="Premium Metal Bed" onerror="this.src='https://images.unsplash.com/photo-1540518614846-7eded433c457?w=700&q=80'">
+        <div class="featured-overlay">
+          <span class="badge">⭐ Best Seller</span>
+          <h3>Premium Double Metal Bed</h3>
+          <p>Our top-selling double bed — heavy-duty steel frame, anti-rust finish, available in multiple colours.</p>
+        </div>
+      </div>
+      <div class="featured-small">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" alt="New Steel Almirah" onerror="this.style.background='#1a4fa0'">
+        <div class="featured-small-overlay">
+          <span>New Arrival</span>
+          <h4>3-Door Steel Almirah</h4>
+        </div>
+      </div>
+      <div class="featured-small">
+        <img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=500&q=80" alt="Metal Study Table" onerror="this.style.background='#0f2f6a'">
+        <div class="featured-small-overlay">
+          <span>Popular Pick</span>
+          <h4>Metal Study Table with Drawer</h4>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-header center fade-up">
+      <p class="section-tag">Contact Us</p>
+      <h2 class="section-title">Visit Our Showroom Today</h2>
+      <p class="section-sub">We're open every day. Come see our full range of metal furniture in person — or just give us a call.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info fade-up">
+        <div class="contact-card">
+          <h3>📞 Phone Numbers</h3>
+          <div class="contact-row">
+            <div class="contact-ic"><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg></div>
+            <div>
+              <a href="tel:9051031702">+91 90510 31702</a>
+              <a href="tel:7439108656">+91 74391 08656</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <h3>📍 Our Address</h3>
+          <div class="contact-row">
+            <div class="contact-ic"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></div>
+            <p>Hatiara Gote, Baguiati,<br>Kolkata – 700157, West Bengal, India</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <h3>🕐 Opening Hours</h3>
+          <div class="hours-grid">
+            <div class="hours-item hours-open">
+              <span>Monday – Sunday</span>
+              <strong>10:30 AM – 9:30 PM</strong>
+            </div>
+            <div class="hours-item">
+              <span>Status</span>
+              <strong style="color:var(--blue)">Open Daily</strong>
+            </div>
+          </div>
+        </div>
+        <a href="https://wa.me/919051031702?text=Hi%2C%20I%20am%20interested%20in%20your%20metal%20furniture.%20Please%20share%20details." target="_blank" class="wa-btn">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Chat on WhatsApp
+        </a>
+      </div>
+      <div class="map-box fade-up fade-up-d1">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3683.0534608523913!2d88.44285547428844!3d22.61447873143608!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f89f030410e15f%3A0x4329f44ca3976036!2sKalyani%20Furniture!5e0!3m2!1sen!2sus!4v1775747768713!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <p class="footer-brand">Kalyani <span>Furnitures</span></p>
+      <p class="footer-desc">Your trusted local metal furniture shop in Baguiati, Kolkata. Strong, durable, and affordable furniture for every home.</p>
+      <a href="https://wa.me/919051031702" target="_blank" style="display:inline-flex;align-items:center;gap:8px;background:#25d366;color:white;padding:10px 18px;border-radius:8px;font-size:14px;font-weight:600;text-decoration:none;">
+        <svg viewBox="0 0 24 24" style="width:16px;height:16px;fill:white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp Us
+      </a>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="#about">About Us</a>
+      <a href="#products">Our Products</a>
+      <a href="#why">Why Choose Us</a>
+      <a href="#featured">New Arrivals</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Products</h4>
+      <a href="#products">Metal Beds</a>
+      <a href="#products">Steel Almirah</a>
+      <a href="#products">Study Tables</a>
+      <a href="#products">Chairs &amp; Racks</a>
+      <a href="#contact">Custom Orders</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Info</h4>
+      <p>📍 Hatiara Gote, Baguiati,<br>Kolkata – 700157</p>
+      <a href="tel:9051031702" style="color:rgba(255,255,255,0.7)">📞 90510 31702</a>
+      <a href="tel:7439108656" style="color:rgba(255,255,255,0.7)">📞 74391 08656</a>
+      <p style="margin-top:8px">🕐 10:30 AM – 9:30 PM<br>Open Every Day</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Kalyani Furnitures, Baguiati, Kolkata. All rights reserved.</p>
+    <p>Metal Furniture | Steel Almirah | Beds | Study Tables | Kolkata</p>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/919051031702?text=Hi%2C%20I%20am%20interested%20in%20your%20metal%20furniture." target="_blank" class="wa-float" aria-label="Chat on WhatsApp">
+  <div class="wa-float-pulse"></div>
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburger.addEventListener('click', () => { mobileMenu.classList.toggle('open'); });
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.remove('open')));
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  window.addEventListener('scroll', () => {
+    document.querySelector('nav').style.boxShadow = window.scrollY > 10 ? '0 2px 20px rgba(0,0,0,0.1)' : 'none';
+  });
+</script>
+</body>
+</html>
